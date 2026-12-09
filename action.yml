@@ -1,0 +1,19 @@
+name: Design token contrast diff
+description: Flag newly unreadable color pairs by comparing two DTCG sRGB token files
+inputs:
+  before:
+    description: Workspace path to the old token JSON file
+    required: true
+  after:
+    description: Workspace path to the proposed token JSON file
+    required: true
+  checks:
+    description: Workspace path to the configured foreground/background pairs
+    required: true
+  fail-on:
+    description: none or regressions; validation errors always fail
+    default: none
+    required: false
+runs:
+  using: node24
+  main: index.mjs
