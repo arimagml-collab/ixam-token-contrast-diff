@@ -1,0 +1,9 @@
+{
+  "checks": [
+    {
+      "foreground": "color.text.helper",
+      "background": "color.surface",
+      "minimum": 4.5
+    }
+  ]
+}
